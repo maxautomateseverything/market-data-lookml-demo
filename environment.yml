@@ -1,0 +1,8 @@
+name: market-lookml-demo
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - sqlite
+  - pip
+  - ipykernel
