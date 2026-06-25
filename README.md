@@ -159,6 +159,3 @@ The LookML files are included as a semantic-layer modelling demo. They are not e
 - Descriptions and business-friendly labels
 - Data quality monitoring view
 
-## Example CV wording
-
-Built a local analytics engineering demo using Python, yfinance, DuckDB, SQL, and LookML-style modelling. Created a market-data ETL pipeline, transformed cleaned data into analytics marts, added SQL data quality checks, and modelled reusable BI metrics such as daily return, cumulative return, volatility, volume, and drawdown.
